@@ -33,6 +33,7 @@ Contribute to the document template by adding new information, refining existing
 
 *Released*: 2026-11-05
 
+* Fix rendering projects with selected question tags, where the questions without these tags are missing
 * Fix rendering a dataset purpose that points to a project objective without text
 * Fix rendering a license entered manually instead of selected from License Selector tool
 * Show the name of the existing data access committee
