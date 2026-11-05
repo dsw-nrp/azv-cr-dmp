@@ -29,6 +29,14 @@ Contribute to the document template by adding new information, refining existing
 
 ## Changelog
 
+### 1.0.2
+
+*Released*: 2026-11-05
+
+* Fix rendering a dataset purpose that points to a project objective without text
+* Fix rendering a license entered manually instead of selected from License Selector tool
+* Show the name of the existing data access committee
+
 ### 1.0.1
 
 *Released*: 2026-07-13
